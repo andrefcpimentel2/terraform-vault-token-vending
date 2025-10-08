@@ -1,6 +1,7 @@
 variable "policy_name" {
   description = "The name of the policy to attach to the generated token."
   type        = string
+  default     = "default"
 }
 
 variable "ttl" {
